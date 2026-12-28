@@ -13,3 +13,6 @@ outputs/frames_v2/
 __pycache__/
 *.pyc
 hero_bg.jpg.jpeg
+
+# Old EDA deck (kept locally; the final deck is iDiamond capstone presentation.pptx)
+Eye_Tracking_Focus_EDA.pptx
