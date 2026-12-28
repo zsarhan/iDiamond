@@ -2,9 +2,6 @@
 
 **Author:** Zahraa Sarhan | **Cohort:** DSB-PT-4-BH | Data Science Capstone
 
-🌐 **Live website:** `<add your deployed link here>`
-📊 **Presentation deck:** `<add the file name / link of the final deck>`
-
 ---
 
 ## 1. Project purpose
