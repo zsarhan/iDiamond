@@ -1,0 +1,13 @@
+Skipping 1 label(s) without a video: ['2100552061.avi']
+8570 clips with frame records
+  subject 10/109
+  subject 20/109
+  subject 30/109
+  subject 40/109
+  subject 50/109
+  subject 60/109
+  subject 70/109
+  subject 80/109
+  subject 90/109
+  subject 100/109
+dataset: (8570, 101), low share 0.058, personal baselines 105/109

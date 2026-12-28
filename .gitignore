@@ -1,0 +1,15 @@
+# Dataset (licensed, very large): request it from the DAiSEE authors
+DAiSEE/
+DAiSEE.zip
+
+# Private: real accounts, password hashes, cookie key and users' saved history
+config.yaml
+user_data/
+
+# Large per-frame data (can be rebuilt with train.py)
+outputs/frames_v2/
+
+# Python cache and duplicates
+__pycache__/
+*.pyc
+hero_bg.jpg.jpeg

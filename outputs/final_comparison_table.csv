@@ -1,0 +1,7 @@
+,CV Macro-F1,CV Accuracy,CV Recall (low),CV ROC-AUC,Test Macro-F1,Test Accuracy,Test Recall (low),Test Precision (low),Test Bal. acc.,Test ROC-AUC
+Dummy baseline,0.484,0.939,0.0,0.5,0.487,0.951,0.0,0.0,0.5,0.5
+Logistic Regression,0.597,0.892,0.308,0.72,0.611,0.883,0.477,0.205,0.691,0.751
+SVM,0.586,0.887,0.291,0.714,0.582,0.848,0.511,0.164,0.688,0.745
+XGBoost,0.593,0.906,0.238,0.697,0.622,0.9,0.432,0.228,0.678,0.728
+Random Forest,0.591,0.886,0.305,0.696,0.564,0.839,0.455,0.143,0.657,0.739
+Ensemble (LR + SVM + XGBoost),0.596,0.898,0.274,0.719,0.609,0.881,0.477,0.201,0.689,0.749

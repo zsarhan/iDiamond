@@ -1,0 +1,15 @@
+{
+  "chosen_features": "v2 + population view",
+  "chosen_model": "LR C=0.03 weight=None",
+  "better_on_validation": true,
+  "val_macro_f1_new": 0.6245385375820158,
+  "val_macro_f1_current": 0.6163129973474801,
+  "val_balacc_new": 0.6207730812013348,
+  "val_balacc_current": 0.6100250278086763,
+  "val_diff_ci95": [
+    -0.013341436006562785,
+    0.02981831103903939
+  ],
+  "n_configs": 112,
+  "threshold_mode": "oof"
+}

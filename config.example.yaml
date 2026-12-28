@@ -1,0 +1,18 @@
+# Demo-only accounts template. app.py copies it to config.yaml on first run.
+# New accounts made with Sign up are saved in config.yaml (not shared on GitHub).
+cookie:
+  name: idiamond_auth
+  key: 5e19f1214b4168e7592a995d318a9795d51ffe0ec094c23f
+  expiry_days: 30
+credentials:
+  usernames:
+    demo@idiamond.app:
+      email: demo@idiamond.app
+      first_name: Demo
+      last_name: Student
+      name: Demo Student
+      password: $2b$12$XD2l2ggeChF/C7y7ajDrsOn7Jg2av873RAlMovCJY008jfS47rrD.
+      failed_login_attempts: 0
+      logged_in: false
+      roles:
+      - student

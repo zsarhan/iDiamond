@@ -1,0 +1,12 @@
+# iDiamond light theme (soothing lavender / aqua-mist / pearl palette)
+[theme]
+base = "light"
+primaryColor = "#7C6EE6"              # soft lavender: buttons, tabs, sliders
+backgroundColor = "#F3EEFF"           # lavender mist
+secondaryBackgroundColor = "#FFFFFF"  # pearl glass: sidebar, inputs
+textColor = "#2E3440"                 # deep slate: crisp, readable text
+font = "sans serif"
+
+[server]
+# Uploads up to 500 MB (videos)
+maxUploadSize = 500

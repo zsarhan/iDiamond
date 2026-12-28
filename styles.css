@@ -1,0 +1,290 @@
+/* ==========================================================================
+   iDiamond: custom styles for the Streamlit app (injected by app.py)
+   Palette: soft lavender #7C6EE6 · ice blue #A5D8FF · aqua mist #5CC9D6
+            lavender mist #F3EEFF · aqua mist bg #E6F4F8 · pearl/glass #FFFFFF
+            slate text #2E3440 · alert orange #E8833A (warnings only)
+   ========================================================================== */
+
+/* Fonts: Poppins for Latin text, Tajawal picks up Arabic characters */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap");
+
+:root {
+  --lav: #7C6EE6;
+  --lav-dark: #6556D9;
+  --ice: #A5D8FF;
+  --aqua: #5CC9D6;
+  --mist: #F3EEFF;
+  --aqua-mist: #E6F4F8;
+  --card: rgba(255, 255, 255, 0.78);
+  --text: #2E3440;
+  --muted: #6B7280;
+  --orange: #E8833A;
+  --tint: #EFEBFF;                         /* light lavender tint for chips */
+  --border: rgba(124, 110, 230, 0.22);     /* subtle lavender borders */
+  --grad: linear-gradient(90deg, #7C6EE6, #5CC9D6);
+  --radius: 18px;
+  --shadow: 0 8px 28px rgba(76, 64, 160, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-hover: 0 14px 36px rgba(76, 64, 160, 0.18);
+  --speed: 300ms;
+}
+
+html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea {
+  font-family: "Poppins", "Tajawal", "Segoe UI", sans-serif !important;
+  color: var(--text);
+}
+[lang="ar"], .arabic { font-family: "Tajawal", "Poppins", sans-serif !important; direction: rtl; }
+
+/* Keep Streamlit's icon fonts working */
+[data-testid="stIconMaterial"], .material-symbols-rounded { font-family: "Material Symbols Rounded" !important; }
+
+h1, h2, h3 { color: var(--text); font-weight: 700; letter-spacing: -0.01em; }
+
+/* ---------- Page load: fade-in / slide-up ---------- */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+[data-testid="stMainBlockContainer"] { animation: fadeUp 380ms ease-out both; padding-top: 2.2rem; }
+.fade-up { animation: fadeUp 380ms ease-out both; }
+
+/* ---------- Frosted glass surfaces + slow shimmer ---------- */
+.brand-bar, .metric-card, .gauge-wrap, .note, .st-key-login_card, .st-key-panel_card, .st-key-webcam_box,
+[class*="st-key-choice_"] {
+  background: var(--card) !important; border: 1px solid rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+.brand-bar, .st-key-login_card { position: relative; overflow: hidden; }
+.brand-bar::after, .st-key-login_card::after {
+  content: ""; position: absolute; top: 0; left: -60%; width: 45%; height: 100%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .55), rgba(214, 236, 255, .35), transparent);
+  transform: skewX(-18deg); animation: glassShimmer 8s ease-in-out infinite;
+}
+@keyframes glassShimmer { 0%, 60% { left: -60%; } 100% { left: 130%; } }
+
+/* ---------- Header bar (every page) ---------- */
+.brand-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 22px; margin-bottom: 22px;
+}
+.brand-bar .wordmark { display: flex; align-items: center; gap: 12px; }
+.brand-bar .wordmark .name { font-size: 1.7rem; font-weight: 700; color: var(--text); line-height: 1; }
+.brand-bar .wordmark .name b { color: var(--lav); }
+.brand-bar .tagline { color: var(--muted); font-size: .92rem; margin-top: 4px; }
+.brand-bar .page-title { color: var(--lav-dark); font-weight: 600; font-size: 1.05rem;
+  background: var(--tint); padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); }
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] { background: rgba(255, 255, 255, 0.72) !important; border-right: 1px solid var(--border);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.side-brand { text-align: center; padding: 4px 0 10px; }
+.side-logo { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 2px; }
+.side-brand .name { font-size: 1.45rem; font-weight: 700; }
+.side-brand .name b { color: var(--lav); }
+.side-brand .tagline { color: var(--muted); font-size: .82rem; }
+.welcome { background: var(--tint); color: var(--lav-dark); border-radius: 12px; padding: 10px 12px;
+  font-weight: 600; margin: 6px 0 14px; text-align: center; border: 1px solid var(--border); }
+
+/* Sidebar navigation buttons look like selectable cards */
+[class*="st-key-nav_"] button {
+  width: 100%; justify-content: flex-start; text-align: left;
+  background: transparent; border: 1px solid transparent; border-radius: 12px;
+  padding: 10px 14px; font-weight: 500; color: var(--text);
+  transition: background var(--speed), transform var(--speed), box-shadow var(--speed);
+}
+[class*="st-key-nav_"] button:hover { background: var(--tint); transform: translateX(3px); border-color: var(--border); }
+.nav-active button { background: var(--grad) !important; color: white !important; box-shadow: var(--shadow); }
+
+/* ---------- Cards ---------- */
+.metric-card {
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 18px 20px; text-align: center; height: 100%;
+  transition: transform var(--speed), box-shadow var(--speed);
+  animation: fadeUp 380ms ease-out both;
+}
+.metric-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.metric-card .label { color: var(--muted); font-size: .9rem; margin-bottom: 4px; }
+.metric-card .value { font-size: 2.6rem; font-weight: 700; line-height: 1.1; }
+.metric-card .sub { color: var(--muted); font-size: .82rem; margin-top: 2px; }
+
+/* Bordered Streamlit containers = soft cards */
+[data-testid="stVerticalBlockBorderWrapper"]:has(> div > [data-testid="stVerticalBlock"]) {
+  border-radius: var(--radius); border-color: var(--border) !important;
+}
+.st-key-login_card, .st-key-panel_card, .st-key-webcam_box {
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px 24px;
+  transition: box-shadow var(--speed), transform var(--speed);
+}
+.st-key-login_card { animation: fadeUp 420ms ease-out both; }
+.st-key-login_card:hover, .st-key-panel_card:hover { box-shadow: var(--shadow-hover); }
+
+/* Home: big selectable cards (buttons) */
+[class*="st-key-choose_"] button {
+  height: 150px; width: 100%; border-radius: var(--radius); background: var(--card);
+  border: 2px solid var(--border); box-shadow: var(--shadow); font-size: 1.15rem; font-weight: 600;
+  white-space: pre-line; transition: transform var(--speed), box-shadow var(--speed), border-color var(--speed);
+}
+[class*="st-key-choose_"] button:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover);
+  border-color: var(--lav); color: var(--lav-dark); }
+
+/* ---------- Buttons ---------- */
+.stButton button, .stDownloadButton button {
+  border-radius: 12px; transition: transform 220ms, box-shadow 220ms; font-weight: 600;
+  border-color: var(--border);
+}
+.stButton button:hover, .stDownloadButton button:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover);
+  border-color: var(--lav); color: var(--lav-dark); }
+/* Primary buttons: smooth lavender-to-aqua gradient */
+.stButton button[kind="primary"], .stDownloadButton button[kind="primary"], [data-testid="stBaseButton-primary"] {
+  background: var(--grad) !important; color: #FFFFFF !important; border: none !important;
+}
+.stButton button[kind="primary"]:hover, [data-testid="stBaseButton-primary"]:hover {
+  color: #FFFFFF !important; filter: brightness(1.05); box-shadow: 0 10px 26px rgba(124, 110, 230, .35);
+}
+
+/* Main call to action (START): gradient, big, softly breathing */
+.st-key-start_btn button {
+  background: var(--grad) !important; color: #FFFFFF !important; border: none !important;
+  font-size: 1.35rem !important; height: 64px; width: 100%; letter-spacing: .04em;
+  box-shadow: 0 6px 18px rgba(124, 110, 230, 0.35);
+}
+.st-key-start_btn button:hover { color: #FFFFFF !important; box-shadow: 0 10px 26px rgba(92, 201, 214, 0.45); }
+/* Stop: same size */
+.st-key-stop_btn button { height: 64px; width: 100%; font-size: 1.2rem !important; }
+/* Reset: secondary outline in lavender */
+.st-key-reset_btn button {
+  background: rgba(255, 255, 255, .6) !important; color: var(--lav-dark) !important;
+  border: 2px solid var(--lav) !important; height: 48px; width: 100%;
+}
+
+/* Login / sign-up submit buttons: gradient, full width */
+[data-testid="stFormSubmitButton"] button {
+  background: var(--grad) !important; color: white !important; border: none !important;
+  width: 100%; height: 48px; font-size: 1.05rem !important;
+}
+[data-testid="stFormSubmitButton"] button:hover { filter: brightness(1.06); color: white !important; }
+[data-testid="stForm"] { border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, .85); }
+
+/* Tabs and inputs: subtle lavender accents */
+.stTabs [data-baseweb="tab"][aria-selected="true"] { color: var(--lav-dark); }
+.stTabs [data-baseweb="tab-highlight"] { background: var(--grad); }
+.stTabs [data-baseweb="tab-border"] { background: var(--border); }
+[data-baseweb="input"], [data-baseweb="select"] > div, [data-testid="stFileUploaderDropzone"] {
+  border-color: var(--border) !important; background: rgba(255, 255, 255, .85) !important;
+}
+
+/* ---------- Webcam box: pulsing lavender ring while recording ---------- */
+@keyframes ringPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(124, 110, 230, 0.55), var(--shadow); }
+  70%  { box-shadow: 0 0 0 14px rgba(124, 110, 230, 0), var(--shadow); }
+  100% { box-shadow: 0 0 0 0 rgba(124, 110, 230, 0), var(--shadow); }
+}
+.st-key-webcam_box.recording, .recording-ring .st-key-webcam_box { animation: ringPulse 1.8s ease-out infinite;
+  outline: 3px solid var(--lav); outline-offset: -3px; }
+.rec-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--orange);
+  margin-right: 6px; animation: blink 1.2s infinite; }
+@keyframes blink { 50% { opacity: .25; } }
+
+/* ---------- Circular focus gauge ---------- */
+.gauge-wrap { display: flex; flex-direction: column; align-items: center;
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 10px 12px;
+  transition: transform var(--speed), box-shadow var(--speed); }
+.gauge-wrap:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.gauge-wrap svg { width: 190px; height: 190px; }
+.gauge-track { stroke: var(--tint); }
+.gauge-arc { transition: stroke-dashoffset 400ms ease, stroke 400ms ease; }
+.gauge-arc.animate { animation: gaugeDraw 400ms ease-out both; }
+@keyframes gaugeDraw { from { stroke-dashoffset: 326.73; } }
+.gauge-value { font-size: 38px; font-weight: 700; }
+.gauge-label { fill: var(--muted); font-size: 12px; }
+.gauge-caption { color: var(--muted); font-size: .9rem; margin-top: 4px; text-align: center; }
+
+/* ---------- Alerts ---------- */
+.focus-alert {
+  background: #FDF0E6; border: 2px solid var(--orange); color: #8A4510; border-radius: var(--radius);
+  padding: 16px 18px; font-size: 1.15rem; font-weight: 600; text-align: center; animation: fadeUp 300ms ease-out both;
+}
+.calm-note { background: var(--tint); border-left: 4px solid var(--lav); border-radius: 10px; padding: 10px 14px; }
+
+/* Progress bars: lavender-to-aqua */
+.stProgress > div > div > div > div { background: var(--grad); }
+
+/* ==========================================================================
+   Background: luminous lavender / aqua-mist / pearl gradient + pond ripples
+   ========================================================================== */
+.stApp {
+  background: linear-gradient(120deg, #F3EEFF 0%, #E6F4F8 30%, #F8F6FC 55%, #EEE8FF 75%, #E6F4F8 100%) !important;
+  background-size: 300% 300% !important; animation: aurora 22s ease-in-out infinite;
+}
+@keyframes aurora { 0%, 100% { background-position: 0% 40%; } 50% { background-position: 100% 60%; } }
+[data-testid="stAppViewContainer"], [data-testid="stHeader"] { background: transparent !important; }
+[data-testid="stAppViewContainer"] > * { position: relative; z-index: 1; }
+
+.ripples { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+/* soft iridescent blobs */
+.ripples .blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .55; animation: blobFloat 18s ease-in-out infinite; }
+.ripples .b1 { width: 420px; height: 420px; left: -80px; top: 10%; background: #D6CCFF; }
+.ripples .b2 { width: 380px; height: 380px; right: -60px; top: 42%; background: #BFE9F2; animation-delay: -6s; }
+.ripples .b3 { width: 300px; height: 300px; left: 40%; bottom: -110px; background: #F1E8FF; animation-delay: -12s; }
+@keyframes blobFloat { 50% { transform: translate(40px, -30px) scale(1.08); } }
+/* concentric pond ripples radiating slowly */
+.ripples .pond { position: absolute; width: 10px; height: 10px; }
+.ripples .p1 { left: 18%; top: 28%; } .ripples .p2 { left: 80%; top: 72%; } .ripples .p3 { left: 56%; top: 12%; }
+.ripples .pond span {
+  position: absolute; left: 50%; top: 50%; width: 520px; height: 520px; margin: -260px 0 0 -260px;
+  border-radius: 50%; border: 2px solid rgba(124, 110, 230, .35); opacity: 0;
+  animation: pondRipple 9s ease-out infinite;
+}
+.ripples .pond span:nth-child(2) { animation-delay: 3s; border-color: rgba(92, 201, 214, .35); }
+.ripples .pond span:nth-child(3) { animation-delay: 6s; }
+.ripples .p2 span { animation-duration: 11s; } .ripples .p3 span { animation-duration: 13s; }
+@keyframes pondRipple { 0% { transform: scale(.05); opacity: .9; } 100% { transform: scale(1); opacity: 0; } }
+
+/* Shimmering "Diamond" in the wordmark: lavender -> aqua -> pearl */
+.brand-bar .name b, .side-brand .name b, .shimmer {
+  background: linear-gradient(90deg, #7C6EE6 0%, #9B8CFF 30%, #5CC9D6 50%, #9B8CFF 70%, #7C6EE6 100%);
+  background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent !important;
+  animation: shimmer 6s linear infinite;
+}
+@keyframes shimmer { to { background-position: -300% 0; } }
+
+/* START button breathes with a soft lavender-aqua glow */
+.st-key-start_btn button { animation: glow 2.4s ease-in-out infinite; }
+@keyframes glow { 50% { box-shadow: 0 0 0 8px rgba(124, 110, 230, .18), 0 10px 26px rgba(92, 201, 214, .45); } }
+
+/* ==========================================================================
+   Message cards
+   ========================================================================== */
+.note {
+  border-radius: 16px; padding: 14px 18px; box-shadow: var(--shadow);
+  border-left: 5px solid var(--lav) !important; font-weight: 500; line-height: 1.4; margin-bottom: 8px;
+  animation: fadeUp 380ms ease-out both;
+}
+.note.alert { background: #FDF0E6 !important; color: #8A4510; border-left-color: var(--orange) !important; }
+
+/* gentle float used by the Home choice icons */
+@keyframes mFloat { 50% { transform: translateY(-8px); } }
+
+/* ---------- Respect reduced-motion preferences ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- Home: choice cards ---------- */
+[class*="st-key-choice_"] {
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px;
+  border: 2px solid transparent; transition: transform var(--speed), box-shadow var(--speed), border-color var(--speed);
+  animation: fadeUp 420ms ease-out both;
+}
+[class*="st-key-choice_"]:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); border-color: var(--ice); }
+.choice { text-align: center; }
+.choice-icon { font-size: 2.6rem; display: inline-block; animation: mFloat 3s ease-in-out infinite; }
+.choice-title { font-size: 1.35rem; font-weight: 700; color: var(--lav-dark); margin-top: 4px; }
+.choice-text { color: var(--muted); margin: 4px 0 6px; }
+
+/* ---------- Sidebar: tighter navigation ---------- */
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] { gap: .45rem; }
+[data-testid="stSidebar"] [class*="st-key-nav_"] button { padding: 12px 16px; font-size: 1rem; }
+
+/* Quick Demo Access: pearl glass outline button with lavender text */
+.st-key-demo_btn button {
+  background: rgba(255, 255, 255, .7) !important; color: var(--lav-dark) !important;
+  border: 1.5px solid var(--lav) !important; height: 46px; font-size: 1rem !important;
+}
+.st-key-demo_btn button:hover { background: var(--tint) !important; }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="96" viewBox="0 0 420 96">
+  <g transform="translate(14,10)">
+    <polygon points="38,0 76,26 38,76 0,26" fill="#2E7D5B"/>
+    <polygon points="0,26 76,26 38,76" fill="#256B4D"/>
+    <polyline points="0,26 22,0 38,26 54,0 76,26" fill="none" stroke="#A8D5BA" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="38" cy="40" r="6" fill="#F4C430"/>
+  </g>
+  <text x="104" y="64" font-family="Poppins, Segoe UI, sans-serif" font-size="50" font-weight="700" fill="#2B2B2B">i<tspan fill="#2E7D5B">Diamond</tspan></text>
+</svg>

@@ -1,0 +1,84 @@
+X (8570, 150, 14), low share 0.058, 109 people
+
+Fold 1/5: train 5895 | checkpoint 962 | test 1713 (22 people)
+    epoch  1  loss 0.6468  checkpoint Macro-F1 0.362
+    epoch  2  loss 0.6126  checkpoint Macro-F1 0.444
+    epoch  3  loss 0.5977  checkpoint Macro-F1 0.403
+    epoch  4  loss 0.6001  checkpoint Macro-F1 0.485
+    epoch  5  loss 0.5919  checkpoint Macro-F1 0.483
+    epoch  6  loss 0.5783  checkpoint Macro-F1 0.616
+    epoch  7  loss 0.5713  checkpoint Macro-F1 0.474
+    epoch  8  loss 0.5596  checkpoint Macro-F1 0.449
+    epoch  9  loss 0.5515  checkpoint Macro-F1 0.512
+    epoch 10  loss 0.5558  checkpoint Macro-F1 0.512
+    epoch 11  loss 0.5426  checkpoint Macro-F1 0.551
+  best epoch 6 (checkpoint Macro-F1 0.616) | test Macro-F1 0.592 | 8.6 min
+
+Fold 2/5: train 5705 | checkpoint 1150 | test 1715 (22 people)
+    epoch  1  loss 0.6393  checkpoint Macro-F1 0.460
+    epoch  2  loss 0.5883  checkpoint Macro-F1 0.529
+    epoch  3  loss 0.5793  checkpoint Macro-F1 0.446
+    epoch  4  loss 0.5647  checkpoint Macro-F1 0.494
+    epoch  5  loss 0.5608  checkpoint Macro-F1 0.471
+    epoch  6  loss 0.5533  checkpoint Macro-F1 0.504
+    epoch  7  loss 0.5502  checkpoint Macro-F1 0.516
+  best epoch 2 (checkpoint Macro-F1 0.529) | test Macro-F1 0.539 | 14.3 min
+
+Fold 3/5: train 5614 | checkpoint 1242 | test 1714 (22 people)
+    epoch  1  loss 0.6395  checkpoint Macro-F1 0.497
+    epoch  2  loss 0.6089  checkpoint Macro-F1 0.438
+    epoch  3  loss 0.5964  checkpoint Macro-F1 0.572
+    epoch  4  loss 0.5883  checkpoint Macro-F1 0.475
+    epoch  5  loss 0.5923  checkpoint Macro-F1 0.519
+    epoch  6  loss 0.5710  checkpoint Macro-F1 0.590
+    epoch  7  loss 0.5736  checkpoint Macro-F1 0.484
+    epoch  8  loss 0.5583  checkpoint Macro-F1 0.535
+    epoch  9  loss 0.5594  checkpoint Macro-F1 0.528
+    epoch 10  loss 0.5530  checkpoint Macro-F1 0.547
+    epoch 11  loss 0.5509  checkpoint Macro-F1 0.562
+  best epoch 6 (checkpoint Macro-F1 0.590) | test Macro-F1 0.574 | 21.0 min
+
+Fold 4/5: train 5673 | checkpoint 1183 | test 1714 (21 people)
+    epoch  1  loss 0.6210  checkpoint Macro-F1 0.535
+    epoch  2  loss 0.5913  checkpoint Macro-F1 0.571
+    epoch  3  loss 0.5941  checkpoint Macro-F1 0.556
+    epoch  4  loss 0.5630  checkpoint Macro-F1 0.582
+    epoch  5  loss 0.5525  checkpoint Macro-F1 0.584
+    epoch  6  loss 0.5411  checkpoint Macro-F1 0.542
+    epoch  7  loss 0.5314  checkpoint Macro-F1 0.573
+    epoch  8  loss 0.5414  checkpoint Macro-F1 0.576
+    epoch  9  loss 0.5356  checkpoint Macro-F1 0.577
+    epoch 10  loss 0.5199  checkpoint Macro-F1 0.554
+  best epoch 5 (checkpoint Macro-F1 0.584) | test Macro-F1 0.562 | 25.8 min
+
+Fold 5/5: train 5861 | checkpoint 995 | test 1714 (22 people)
+    epoch  1  loss 0.6474  checkpoint Macro-F1 0.488
+    epoch  2  loss 0.6135  checkpoint Macro-F1 0.520
+    epoch  3  loss 0.5957  checkpoint Macro-F1 0.529
+    epoch  4  loss 0.5906  checkpoint Macro-F1 0.475
+    epoch  5  loss 0.5744  checkpoint Macro-F1 0.488
+    epoch  6  loss 0.5693  checkpoint Macro-F1 0.498
+    epoch  7  loss 0.5525  checkpoint Macro-F1 0.539
+    epoch  8  loss 0.5528  checkpoint Macro-F1 0.512
+    epoch  9  loss 0.5421  checkpoint Macro-F1 0.539
+    epoch 10  loss 0.5372  checkpoint Macro-F1 0.526
+    epoch 11  loss 0.5361  checkpoint Macro-F1 0.493
+    epoch 12  loss 0.5296  checkpoint Macro-F1 0.470
+  best epoch 7 (checkpoint Macro-F1 0.539) | test Macro-F1 0.552 | 35.9 min
+
+===== CNN-BiGRU: all out-of-fold predictions (5 folds) =====
+Accuracy    0.840
+Macro-F1    0.565
+Weighted-F1 0.870
+              precision    recall  f1-score   support
+
+           0      0.958     0.868     0.911      8069
+           1      0.153     0.383     0.219       501
+
+    accuracy                          0.840      8570
+   macro avg      0.555     0.626     0.565      8570
+weighted avg      0.911     0.840     0.870      8570
+
+Confusion matrix (rows = true, columns = predicted):
+[[7005 1064]
+ [ 309  192]]

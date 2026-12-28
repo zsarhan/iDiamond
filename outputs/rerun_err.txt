@@ -1,0 +1,802 @@
+C:\Users\zahra\AppData\Roaming\Python\Python313\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797955642.126175   31616 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797955647.682425   31616 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: Logging before InitGoogle() is written to STDERR
+E0000 00:00:1797955649.843767   31616 engine_factory.h:258] Failed to register engine: ALREADY_EXISTS: Engine type already exists: 3
+=== Source Location Trace: === 
+./third_party/odml/litert_lm/runtime/engine/engine_factory.h:170
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=000002625427EAD0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0000026210C57A00, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=000002627E0FEC60, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1277] Flatbuffer model initialized directly from incoming litert model.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=000002625427EAD0, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0000026210C57A00, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=000002627E0FEC60, name=CpuAccelerator
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_89a31a65977b470aabab2f83244a825d_9742dcef324d4f6a8e23f5b5660b5be7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_4e952fc42bad4b09be95cb3590b8f2ee'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_09abf434ad4f4c3cb58a9db083a544e0_8bcf17c130844a918cba857738b40c4e'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_b77b13fbf9ab4fab96cb5f3507847553'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_a0c7a61f9aea477ca8ee0d55889f0b95_d445d8bfb61c4822a978c7c30db01ea2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_8027bf6eb64e49668a5482ee480b3479'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_f442b8feddbd4a6280975dbab8437621_0d95204c5c97467aa3ef4637617bba77'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_1ac3f8eb94f944c184bae3d26ba78d63'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_da727e82e9d74654a43d1c1676dead1d_1071ae1daceb44a9b7a79c71b0ababa0'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_dd6cda71015549cba24d816a4e8419d3'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_411f2dfec3124d9d998e696d6ffd0d20_04208c0f84ad4d078d2b5a65001a6f1b'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_77c24c49c1624b18a82b6f21ba2008ec'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_224c04054d6f4886a6b22a794a4e3626_1c8cdb438e4042e2b398cb4f2f7c8c8b'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_55d00ea9f10a42038b4ab59586c9b9f2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_ac60014f617e42a792450f116f79acaf_9a64574e04874e25a5033b0646d7d939'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_f87e9b3f89294defbc53505e6332df96'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_336db1e440e5470a865357fcd7e2891b_b1b09b680b3d4447b2ac8aab1ef07d84'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_3f4cacbf1a4d416291bf187de8bebb32'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_35cdc7d21a0e43d4912869d2440d6b66_aa3de84822f44fa69f9f4d409289d441'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_af9cff93820247a386f3bf0457206166'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_c34f0b33dde543338a04f7d2b9471cef_7213d37d460e45c4a30877a68bbd9e45'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_b3c42e88a3ac4df282bd63c187086016'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_1063fafbe27947519e40e119b35165aa_2a68718ce2bc4bd0bc78c89d5cddf78a'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_605c6ae46199475ba66d9a679932be28'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_53f31659b8a0431a8acb0db75945e41e_70b36a6d65694304a05f26711536b273'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_6898a5ae0efb492dbd04afb03e8c567f'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_96e43764aaa847858c2e4e96877151a6_58282e6026a1428c8a206b525663bd14'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_9bb06d1687384e37a49311231257061f'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_7b18a77fea27484c89f0eb3d9bc3eccf_bfec32bbb6364fce9132398e4bbe5644'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_00ea8f98c7b74dc78306a88fef0a6dab'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_47d7e7db5a874b72893b09341f56087f_52bbd99f06f2495ea8415d86712db598'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_6e8e84fcaab34a81b9d80966fcc6d4c2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_8843c88d91b440538334693687e136da_ec0077d224e041fcaa00af27608db79c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_3f5ea1f531834aa2aaf8d36e9b087915'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_274dec61586f4cb39af875c4d2ea7745_885f4d6eb80c4d788002b94526afe624'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_f88bdea22a094b909023cf6affc5ff68'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_9be59d71659842ee8e0e3dd2d526fc3e_5667062e9ee34b6d8625d6dd5d3d6931'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_9b0af9cb30194b199b7233d64470ea4a'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_40b85469ee404bcca941c081172285f8_c4a7fe9637bb4a39b70ae2df5fd9b3ad'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_bf7e6a7b443f4a8fb5c0ee98d8a26487'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_99e6ae1f27c744a6914de7d5792ea97d_3a107312faa5473680628c986c8561d5'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_4c00092e242343b191977d0477042795'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_31a27720501949efa611c3b693c77a20_7c4af1fb6bfa404393318f9097e071be'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_53470138198c4515aac3ea5ef6e60c0e'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_ebaf6035643e4a89ae34a6efbec9c05f_0a02a9a6e52b435eb86d70d2a7879d99'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_c7f0000dc20545e18b0567023d17e055'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_a07877ac0d1247728352d905d1756343_7300da6fac3f451096a8a0f494da7afe'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_dbb0aca829a64e19b57f47c46b966e59'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_acf332aeb8c74e2b824c144906c0bd27_ce58287f6f4c477d902e16f35197a070'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_788b9f589bc145d8a5c3f58e48d91405'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_8c1bf64eadd645e1b167687510864dcf_2f2607136efa452ab9d1f57606e4c82c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_e26f005060504631b98ef588205591ab'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_4e84343a54ed4c06a2b67dbc14958129_308b39ff183b4cb0ac2436ba440170ab'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_fff7d2dbb26041a1976621977a459926'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_450c9d3d862343dbab83f82b0d6bc7f8_7c1cf5ea6f6248c19af0b91df9812588'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_950834a97dae4831afba246309c95d55'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_6e23ef0250de44718c7f2ce486992c99_9bd766ac51e54553bb605193c48542d7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_ee3031a965fe4748a1e8754f2be1227b'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_3d3d011c1442436092f2212c6c2ab8bc_ca4ec8c55d0c4f979782f182159d1dd8'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_e92cbbdd35d94319bb07a000f2ad756f'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_16f624b4e247446294067f2c3b7ccbc5_8c19c051f5a840c98114a7e1f2faa0e1'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_f43e87436688418ca42c80c8d3511b41'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_461880d83afd4a3b98b42c6c08960657_63815dc5076d46ccb997bb50ec7e79de'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_bae05f05ebde485e890ff5225992a4b7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_35733a3e05b94586955e04d5fabd08ca_421d87dfe23245648cfc7891eeed0f9c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_325fdcbe32f14c468ad55723256f5817'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_03e4120fb2d5430aa5ce2b7e8735dc4e_7810aeb42a6244f79759cf320743667d'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_fd8d2723144e4dc6aa4faea677be7175'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_a92e3922c497480386b64df2c823163e_29cd62865519418c89e2fe2e60d5d7bd'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_367259995ddf4723b6520ffd500235eb'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_e0b03481b8f341eb9834f02235062db7_9908699aa0cb4bb18068dd19053ed431'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_41f4bb3a1515453e97e47a9345477853'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_85805a0bf54c41e3bbf4103bcc844d6d_4f023a7d104d4a3f861b89b3dd53d2fb'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_ce19e18b57bc44c1943c53809812f5a4'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_ea5f57d4239b4f059da4d47130e06da5_94d0bbf5c37a4bf885c146fe30f5f5d2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_fbacc7c913194fd1a8d35917b1f02f28'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_bd4cffb0852a46a3972a689423f23c69_78df21392ee84f929600e87a3294a7e1'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_76614ab488774889b57372f5a63e34f7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_333c0e261d944c8ebebf5da033537d3a_c67e5099bef446598333a9e19b44b7bd'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_14e812a2694e4eeb915197f36b1a1c84'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_7a3d3c5c5bf74347af6680d59edfa459_132a66b8e20d4358876b945545728b4c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_3aca28654d484f45b58f9283e86f3954'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_cfe1ae58d28140f4a417ddf6b837291f_e87bf73aaf8d43f9b6b2a156d4741f70'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_32a35a7d5cef4e6cb85c5d613fdbfc65'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_0313ae973cc74c96861b403995c72500_53c002665d0d44ddb92937415d85a524'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_1865b9fa55ae4dc59c205ae48d83c3f0'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_d8f091ba3a9940028588e4e111081bb6_983f268de3e448058c7cae5b49ec8d42'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_3ee02e6948b9445986de91a110ef9f01'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_0ebfec80343c49f985b1a8aa304a9ba2_9c71484780c643b9a2fe2efa2232bb1a'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_c0fd937eec9d435a8002e5cbeb5a64ed'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_f7bf9f765aa04890b842b96b96baffd2_3a79c3fd12494a298dfb4c7167f71101'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_debe54177bab497da0a02bea4f081ed6'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_c0212ce1ae18495e9b68cf25a7313a40_4da574f9f23f400aaf9fe58d00380fc7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_12774c92aee64feea3b5e58bb126e981'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_fe05360b158c4eada953d9fae3bb83b6_2ec53b4d709e49f29ce6bccbde4e3b9c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_0adc8634dde745a29be9752fdc27e7d7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_ae47d1cea99f42e3b7dcf05bb14b10b3_82cb2ddaec114288b5fd142fa70eaa07'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_099fe89fec994e15804472f3c6677778'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_8b9f04fce34e4f34a4978dc5edfa82ac_ff453b89ac3d477b9eca094b3e4458b1'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_8f6ec1e24cca48448d307a28d80a25eb_d5af4228e27d4e18b165e44dddcf069d'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_8d5494002e58469b80c2cdf76358fdf9_e464b0a6149a48bda91a6b6ea825b4c0'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_4ad448add0d74493a6bf41e2468f05b6_e4742bd3c039416d82df196684f8d387'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_5494259c3bc84ef4a942d6f8e5d07c1b_e7056f9e2e3141a8a72efbe3cdb66a2c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_eec8bd1457264b6aa76e24a968215dca_db58f1cd7b774c1ca1185fef50159409'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_0eb161ad896e439bb0fbbf4ba95e1433_f71836c852e44de58f02e5622a3aa9a1'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_6724058226814b419a464f2c16a85ebd_46577bd09b164ec387ebae03256e68c7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_109b085db29d4932ab304f0928c01d90_4037c3fa1896486a9e7df8f94401a192'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_f51537fa0da84acc8fcb9cf40ddc294e_3a46de3956b14ce992df90f1c7f47827'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_463070ffe9d24f0a8569e6456299cf9c_23dc62507196461caef149c60057fb97'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_e3ae059c7c2b41458104cb9db72f39a3_ce5c413023104042afcfb799fde8f90f'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_56245a45d2ca4779b9cd7708a25963a9_65cfcf9cc47b48fdace82191c55dcbd1'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_6abb89e0d2cb4c0a8315721815d67b59_de262a875d8844bdb78d9af6dae4d90b'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_894451d5ecfa44abbbc6bf728995a9de_ebc5e74b0a8f4ccbbd6e5dfd8d8c21b7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_3fb5423953944883ad385d5ea0853e76_8984fed56bd14b4c99bca787c228ed32'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_565b4683853c4a0ca926a821d89b9c62_67088256438b4a13b5c368cbb168e814'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_d65839eaf7504862b99c149bbb52d852_1e6b3ec0570a4aed8ab454cf41c56af6'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_1e028e93390946bdbd614d541af61498_147d8a11fcd040e9873c6c1884f37d74'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_ab0a1c1b2f7c4a44a4010f5301631896_2bea6de9922844f7ab2222ea0a6e3465'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_a0ae5dd83c2f44318433eecbf4c31289_5f6f7f1149024b6dbbe66e991d1c7516'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_a342317ae3ad435baa546ec7b0bc1dfd_aeb0b20e487c465b9a9815adda3c0570'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_01fc940417764dc7b4cf112620a765b2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_695b7ba7f8fb427e9e19068a8db8ba10_1b8099d579564ed98252f4cd2866bfb5'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_9179a74d58774dd992ba2a6e8e429ea9'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_be03544ca17c4e9f8cc0f661174357eb_491ca7c7917240b48ea6a929d5cbc5b9'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_f5ed3fb4c020446a98957c1d032aa2ae'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_34969767d04749c79e317c480fc44a89_2cf654a37a7c44f4ba43361bd8f088eb'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_9c000528fd5a47dbb5acc735e943bff2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_b701908dc55144c095ac306e6a738940_42432f5e2d2f4c5082579a4d78939070'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_21276cab25ad47eb837a78c6da12c7f1'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_07f7eb91f6524bd194c4463f7d8048f1_ccbeccefbb7443dca6c04b6c6a3b0893'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_17faef5033f74133ab465d9740566ede_10900f935782479fb7127ade09ba9a23'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_5128be27438545ab91ffc38bdf44f5bd'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_06a32a755ec7441d837e343496d2b607_8975621b3b514a7d95078ab61de1b528'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_9a5835df51f44e208458e50966e60a10_9adec66aa23a451f8194d0579666293f'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_a2920955a69946ae8af95ac1d019807e_d5dc051ae6194b19adc9f4b38b3156b8'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_d788b4d852f244d5a3c592c696748069'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_876cff71751a4e9e9385601c9bcf79e7_ea081e6890eb47e3aaa39b059e4f6e71'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_a9c048ff71804d69b11952c4af8aa0d9'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_ecbee6078c314fee898e805842e32a07_241685a4e44b4b398dc6e6a0a15cf3d4'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_1c12d1e130854672a75bf0b49b7a4311'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_4972ac158648400490a0cbd5b377e68f_e6d1126b78244e8f8d03a861ab31f880'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_56bfd74a18dd428aac2dd581b2c606fe'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_5bb9add5206e442283dc7426d5905b14_25e490627f3047c8b0596a281ce19832'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_d7c997948bf7438eb3161f10c3f7e335'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_66918b9963a34e5bb562384ae26f3894_a42368336e2a4d4fb56edc75c2dfa00a'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_4c60283c27674baf8c9cba430b1385a0'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_5c1ae1a70ae942539815cacbc94d33d1_4d39bf3363fd474b911ccde90732b37b'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_dbb3725ace4f431fb4aefe729bf1e4e8'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_481b3bf3bc524f11bf0670b2c09c785f_ce9179e635de49c59d3bdda47cb209c2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_41ee304851b64c7eb85ef7e33cbedc12'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_4b47475d10584451b566d75753226c4e_5502b892422e48ce81fc529ccd4ac6f3'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_20f5babf0d5f441db9c15169ee46bcd2'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_e70c705700b749bc9bff663a6b9bb9c4_a1463e106ca248bdb88157503dabefe7'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_6c3934d8383a4a418974607ac7c1ff2c'
+Traceback (most recent call last):
+  File "C:\Users\zahra\AppData\Local\Programs\Python\Python313\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py", line 386, in main
+    del cache[rtype][name]
+        ~~~~~~~~~~~~^^^^^^
+KeyError: 'C:\\Users\\zahra\\AppData\\Local\\Temp\\joblib_memmapping_folder_29632_69f1f22118a840838eb5ff1788d8fc79_e2156b331b19415a9ab7c1b8da82e13d'

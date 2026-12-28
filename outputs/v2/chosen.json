@@ -1,0 +1,24 @@
+{
+  "method": "lr",
+  "method_name": "ML v2: Logistic Regression",
+  "ema_alpha": 1.0,
+  "threshold": 0.14592084509129694,
+  "threshold_off": 0.14592084509129694,
+  "metrics": {
+    "Accuracy": 0.9267002518891687,
+    "Macro-F1": 0.6275168174736647,
+    "F1 (low)": 0.2936893203883495,
+    "Precision (low)": 0.3235294117647059,
+    "Recall (low)": 0.2688888888888889,
+    "ROC-AUC": 0.7435877466251297,
+    "Within-person AUC": 0.6803252418766255,
+    "PR-AUC": 0.23303694184259435,
+    "Brier": 0.04882239948999073,
+    "False alerts / h": 0.40806045340050373,
+    "True alerts / h": 0.7707808564231737,
+    "TN": 7237.0,
+    "FP": 253.0,
+    "FN": 329.0,
+    "TP": 121.0
+  }
+}
